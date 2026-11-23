@@ -26,7 +26,12 @@
 * Some challenges were tring to actually find the parts within node2D as it was difficult trying to find collisionObject2D and also trying to figure out what link the person used to find the sprite.
 * Next time gonna try and make a platform and figure out how to put Godot into my IDE.
 
-
+### 11/22/2026:
+* Continue watching [this video](https://www.youtube.com/watch?v=oED12Mo2018) and [this video](https://www.youtube.com/watch?v=Lh9xOh7nhLo)
+    * First one is how to use godot and the second one is how to connect godot to IDE
+* Attempted to add godot onto IDE including installling godot had some issues that still has to be resolved which will be continued over Thanksgiving break. 
+* SOme challenges were finding a up to date video and just figuring out how to install godot because most of the stuff we need are already on our IDE but that was a struggle. 
+* Next time gonna finish the setup and fix my sprite and start to build a platform
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
