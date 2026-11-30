@@ -32,6 +32,30 @@
 * Attempted to add godot onto IDE including installling godot had some issues that still has to be resolved which will be continued over Thanksgiving break. 
 * SOme challenges were finding a up to date video and just figuring out how to install godot because most of the stuff we need are already on our IDE but that was a struggle. 
 * Next time gonna finish the setup and fix my sprite and start to build a platform
+
+### 11/23/2026
+* Continue watching [this video](https://www.youtube.com/watch?v=oED12Mo2018) and [this video](https://www.youtube.com/watch?v=Lh9xOh7nhLo)
+
+``` java
+# Create a vector with coordinates (2, 5).
+var a = Vector2(2, 5)
+# Create a vector and assign x and y manually.
+var b = Vector2()
+b.x = 3
+b.y = 1
+```
+* Used to create two vectors one is set with coordinates while the other one is assgined manually
+
+``` java
+var c = a * 2  # (2, 5) * 2 = (4, 10)
+var d = b / 3  # (3, 6) / 3 = (1, 2)
+var e = d * -2 # (1, 2) * -2 = (-2, -4)
+```
+* Is also used to make vectors but increases the distance between the points using scalar which multiplies or divdies the distance between the dots.
+
+* Challenges were trying to understand the code as it is different compared to what we have been learning.
+* Next steps is continuing to tinker with Godot and fixing the IDE connect situation. 
+
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
