@@ -56,6 +56,31 @@ var e = d * -2 # (1, 2) * -2 = (-2, -4)
 * Challenges were trying to understand the code as it is different compared to what we have been learning.
 * Next steps is continuing to tinker with Godot and fixing the IDE connect situation. 
 
+
+### 11/30/2026
+* Continue watching [this video](https://www.youtube.com/watch?v=oED12Mo2018) and [this video](https://www.youtube.com/watch?v=Lh9xOh7nhLo)
+
+``` java
+float area_range = 5.0 
+
+void set_param(value: float)
+
+float get_param()
+```
+* Shows the range of the area in the units of meters and shows the maximum distance between two points
+
+``` java
+bool debug_fill = true 
+
+void set_enable_debug_fill(value: bool)
+
+bool get_enable_debug_fill()
+```
+* If boolean is true then it will fill in with a solid fill color
+
+* Challenges were trying to understand the code and figuring out how to change the stuff without it crashing
+* Next steps is continuing to tinker and learn my tool
+
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
