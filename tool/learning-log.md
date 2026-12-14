@@ -81,6 +81,36 @@ bool get_enable_debug_fill()
 * Challenges were trying to understand the code and figuring out how to change the stuff without it crashing
 * Next steps is continuing to tinker and learn my tool
 
+### 12/13/2026
+* Continue watching [this video](https://www.youtube.com/watch?v=oED12Mo2018)
+
+``` js
+$Left.target = $Right.get_node("Receiver")
+
+# Left
+var target: Node
+func execute():
+	# Do something with 'target'.
+
+# Right
+func _init():
+	var receiver = Receiver.new()
+	add_child(receiver)
+```
+* Nodes are siblings and the parent-child relationsip also applies towards the relations of objects
+
+``` js
+const MyNode = preload("my_node.gd")
+const MyScene = preload("my_scene.tscn")
+var node = Node.new()
+var my_node = MyNode.new() # Same method call.
+var my_scene = MyScene.instantiate() # Different method call.
+var my_inherited_scene = MyScene.instantiate(PackedScene.GEN_EDIT_STATE_MAIN) # Create scene inheriting from MyScene.
+```
+ * Creating node and scene and the larger and more complex the node is, the more of a reason to build a scene
+
+ * Challenges were to find time to do this and also figure out what the lines mean
+ * Next steps continue to tinker especially during winter break
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
